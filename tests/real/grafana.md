@@ -1,4 +1,16 @@
-Excerpt of CHANGELOG.md from grafana/grafana at 4004c63da969065d2eaba4cded553336486fc926, cut by tests/real/fetch.sh
+Excerpt of CHANGELOG.md from grafana/grafana at 30d6a779d6527be6d7fe4b1ca00612243ef61c0c, cut by tests/real/fetch.sh
+
+- …
+
+# 13.3.2 (2026-11-24)
+
+### Security
+
+- …
+
+### Features and enhancements
+
+- …
 
 - …
 
@@ -33,6 +45,14 @@ Excerpt of CHANGELOG.md from grafana/grafana at 4004c63da969065d2eaba4cded553336
 - …
 
 ### Plugin development fixes & changes
+
+- …
+
+- …
+
+# 13.2.7 (2026-11-24)
+
+## Security
 
 - …
 
@@ -137,6 +157,14 @@ Excerpt of CHANGELOG.md from grafana/grafana at 4004c63da969065d2eaba4cded553336
 - …
 
 ### Plugin development fixes & changes
+
+- …
+
+- …
+
+# 13.1.11 (2026-11-24)
+
+## Security
 
 - …
 
@@ -265,6 +293,14 @@ Excerpt of CHANGELOG.md from grafana/grafana at 4004c63da969065d2eaba4cded553336
 - …
 
 ### Plugin development fixes & changes
+
+- …
+
+- …
+
+# 13.0.14 (2026-11-24)
+
+### Security
 
 - …
 
@@ -438,6 +474,14 @@ Excerpt of CHANGELOG.md from grafana/grafana at 4004c63da969065d2eaba4cded553336
 
 - …
 
+# 12.4.16 (2026-11-24)
+
+### Security
+
+- …
+
+- …
+
 # 12.4.15 (2026-11-10)
 
 ### Security
@@ -551,50 +595,6 @@ Excerpt of CHANGELOG.md from grafana/grafana at 4004c63da969065d2eaba4cded553336
 - …
 
 # 12.4.5 (2026-06-23)
-
-### Features and enhancements
-
-- …
-
-### Bug fixes
-
-- …
-
-- …
-
-# 12.4.4 (2026-06-09)
-
-### Features and enhancements
-
-- …
-
-### Bug fixes
-
-- …
-
-- …
-
-# 12.4.3+security-02 (2026-05-12)
-
-### Bug fixes
-
-- …
-
-- …
-
-# 12.4.3 (2026-04-14)
-
-### Features and enhancements
-
-- …
-
-### Bug fixes
-
-- …
-
-- …
-
-# 12.4.2 (2026-03-25)
 
 ### Features and enhancements
 

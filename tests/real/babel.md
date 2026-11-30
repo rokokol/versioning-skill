@@ -1,4 +1,4 @@
-Excerpt of CHANGELOG.md from babel/babel at ac85707dd95943aa84f43b078929d324d3f768c3, cut by tests/real/fetch.sh
+Excerpt of CHANGELOG.md from babel/babel at 73c4539f5e60c9ad117588ee1ad96e7cb85a5003, cut by tests/real/fetch.sh
 
 # Changelog
 
@@ -10,6 +10,19 @@ Excerpt of CHANGELOG.md from babel/babel at ac85707dd95943aa84f43b078929d324d3f7
 
 - …
 
+- …
+## v8.1.4 (2026-11-27)
+
+#### :bug: Bug Fix
+- …
+
+#### :house: Internal
+- …
+
+#### :running_woman: Performance
+- …
+
+#### :microscope: Output optimization
 - …
 ## v8.1.3 (2026-11-20)
 

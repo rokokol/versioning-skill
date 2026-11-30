@@ -1,4 +1,4 @@
-Excerpt of CHANGES.md from psf/black at 3aa7c1f7b953b7d7ff0ce86c1650b0ff5e4d7d2b, cut by tests/real/fetch.sh
+Excerpt of CHANGES.md from psf/black at 573c81eb4628d376165c6c4f6e2893801c150d0f, cut by tests/real/fetch.sh
 
 # Change Log
 

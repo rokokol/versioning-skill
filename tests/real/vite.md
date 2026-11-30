@@ -1,6 +1,7 @@
-Excerpt of packages/vite/CHANGELOG.md from vitejs/vite at 9a8d1a98922c5e445e8a618b8c27f84c63b9fbff, cut by tests/real/fetch.sh
+Excerpt of packages/vite/CHANGELOG.md from vitejs/vite at 841132ea38d02036bf436375357779af51a68ce5, cut by tests/real/fetch.sh
 
-## [8.4.0-beta.1](https://github.com/vitejs/vite/compare/v8.3.8...v8.4.0-beta.1) (2026-11-16)
+## [8.4.0](https://github.com/vitejs/vite/compare/v8.3.8...v8.4.0) (2026-11-26)
+
 ### Features
 
 - …
@@ -13,6 +14,10 @@ Excerpt of packages/vite/CHANGELOG.md from vitejs/vite at 9a8d1a98922c5e445e8a61
 
 - …
 
+### Documentation
+
+- …
+
 ### Miscellaneous Chores
 
 - …
@@ -22,6 +27,16 @@ Excerpt of packages/vite/CHANGELOG.md from vitejs/vite at 9a8d1a98922c5e445e8a61
 - …
 
 ### Build System
+
+- …
+
+### Beta Changelogs
+
+#### [8.4.0-beta.2](https://github.com/vitejs/vite/compare/v8.4.0-beta.1...v8.4.0-beta.2) (2026-11-25)
+
+- …
+
+#### [8.4.0-beta.1](https://github.com/vitejs/vite/compare/v8.3.8...v8.4.0-beta.1) (2026-11-16)
 
 - …
 
@@ -584,19 +599,4 @@ Excerpt of packages/vite/CHANGELOG.md from vitejs/vite at 9a8d1a98922c5e445e8a61
 - …
 
 ### Bug Fixes
-
-- …
-
-### Miscellaneous Chores
-
-- …
-
-## <small>[8.0.1](https://github.com/vitejs/vite/compare/v8.0.0...v8.0.1) (2026-03-19)</small>
-### Features
-
-- …
-
-### Bug Fixes
-
-- …
 

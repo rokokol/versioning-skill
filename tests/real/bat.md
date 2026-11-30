@@ -1,10 +1,22 @@
-Excerpt of CHANGELOG.md from sharkdp/bat at 25d43020d85cf178323202e1fda36398ce938915, cut by tests/real/fetch.sh
+Excerpt of CHANGELOG.md from sharkdp/bat at c59f44b79bd745587ff23e0499f5e983f844fe2f, cut by tests/real/fetch.sh
 
 # unreleased
 
-## Other
+## Features
+
+## Bugfixes
 
 - …
+
+## Other
+
+## Syntaxes
+
+## Themes
+
+## `bat` as a library
+
+# v0.27.0
 
 ## Features
 
@@ -588,15 +600,3 @@ Excerpt of CHANGELOG.md from sharkdp/bat at 25d43020d85cf178323202e1fda36398ce93
 - …
 
 - …
-
-- …
-
-- …
-
-- …
-
-- …
-
-- …
-
-## Changes

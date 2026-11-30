@@ -1,4 +1,22 @@
-Excerpt of CHANGELOG.md from typescript-eslint/typescript-eslint at ca9c0eb71075c197e7c27c7eee2e65c6a3d24fc9, cut by tests/real/fetch.sh
+Excerpt of CHANGELOG.md from typescript-eslint/typescript-eslint at 5987e7c9768739cda34069ccd381be1d4e173119, cut by tests/real/fetch.sh
+
+## 8.74.0 (2026-11-23)
+
+### 🚀 Features
+
+- …
+
+### 🩹 Fixes
+
+- …
+
+### ❤️ Thank You
+
+- …
+
+- …
+
+- …
 
 ## 8.73.0 (2026-11-16)
 
@@ -579,24 +597,6 @@ Excerpt of CHANGELOG.md from typescript-eslint/typescript-eslint at ca9c0eb71075
 - …
 
 ### ❤️ Thank You
-
-- …
-
-- …
-
-## 8.53.0 (2026-01-12)
-
-### 🚀 Features
-
-- …
-
-### 🩹 Fixes
-
-- …
-
-### ❤️ Thank You
-
-- …
 
 - …
 

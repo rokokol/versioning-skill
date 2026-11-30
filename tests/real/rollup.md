@@ -1,6 +1,42 @@
-Excerpt of CHANGELOG.md from rollup/rollup at a845aca377e70a43bab0575931f2d403de1c35fa, cut by tests/real/fetch.sh
+Excerpt of CHANGELOG.md from rollup/rollup at c728cb2481bc0ef4cc29f59c5a3df2ca01f8e5c1, cut by tests/real/fetch.sh
 
 # rollup changelog
+
+## 4.69.1
+
+- …
+
+### Bug Fixes
+
+- …
+
+### Pull Requests
+
+- …
+
+## 4.69.0
+
+- …
+
+### Features
+
+- …
+
+### Pull Requests
+
+- …
+
+## 4.68.9
+
+- …
+
+### Bug Fixes
+
+- …
+
+### Pull Requests
+
+- …
 
 ## 4.68.8
 
@@ -559,42 +595,6 @@ Excerpt of CHANGELOG.md from rollup/rollup at a845aca377e70a43bab0575931f2d403de
 - …
 
 ## 4.60.2
-
-- …
-
-### Bug Fixes
-
-- …
-
-### Pull Requests
-
-- …
-
-## 4.60.1
-
-- …
-
-### Bug Fixes
-
-- …
-
-### Pull Requests
-
-- …
-
-## 4.60.0
-
-- …
-
-### Features
-
-- …
-
-### Pull Requests
-
-- …
-
-## 4.59.1
 
 - …
 
