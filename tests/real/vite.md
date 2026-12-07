@@ -1,4 +1,33 @@
-Excerpt of packages/vite/CHANGELOG.md from vitejs/vite at 841132ea38d02036bf436375357779af51a68ce5, cut by tests/real/fetch.sh
+Excerpt of packages/vite/CHANGELOG.md from vitejs/vite at eab6b3bb96c1bbfb22a0a6ba166a92998e52d537, cut by tests/real/fetch.sh
+
+## <small>[8.4.1](https://github.com/vitejs/vite/compare/v8.4.0...v8.4.1) (2026-12-02)</small>
+### Features
+
+- …
+
+### Bug Fixes
+
+- …
+
+### Performance Improvements
+
+- …
+
+### Miscellaneous Chores
+
+- …
+
+### Code Refactoring
+
+- …
+
+### Tests
+
+- …
+
+### Build System
+
+- …
 
 ## [8.4.0](https://github.com/vitejs/vite/compare/v8.3.8...v8.4.0) (2026-11-26)
 
@@ -571,32 +600,3 @@ Excerpt of packages/vite/CHANGELOG.md from vitejs/vite at 841132ea38d02036bf4363
 ### Miscellaneous Chores
 
 - …
-
-### Code Refactoring
-
-- …
-
-## <small>[8.0.3](https://github.com/vitejs/vite/compare/v8.0.2...v8.0.3) (2026-03-26)</small>
-### Features
-
-- …
-
-### Bug Fixes
-
-- …
-
-### Miscellaneous Chores
-
-- …
-
-### Tests
-
-- …
-
-## <small>[8.0.2](https://github.com/vitejs/vite/compare/v8.0.1...v8.0.2) (2026-03-23)</small>
-### Features
-
-- …
-
-### Bug Fixes
-

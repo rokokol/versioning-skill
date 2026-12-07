@@ -1,14 +1,18 @@
-Excerpt of CHANGELOG.md from sharkdp/bat at c59f44b79bd745587ff23e0499f5e983f844fe2f, cut by tests/real/fetch.sh
+Excerpt of CHANGELOG.md from sharkdp/bat at 48bb74f2f98eba911bf169b90a5a07ad9fd0522e, cut by tests/real/fetch.sh
 
 # unreleased
 
 ## Features
+
+- …
 
 ## Bugfixes
 
 - …
 
 ## Other
+
+- …
 
 ## Syntaxes
 
@@ -594,9 +598,5 @@ Excerpt of CHANGELOG.md from sharkdp/bat at c59f44b79bd745587ff23e0499f5e983f844
 # v0.9.0
 
 ## Features
-
-- …
-
-- …
 
 - …

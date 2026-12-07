@@ -1,4 +1,14 @@
-Excerpt of CHANGELOG.md from vuejs/core at 7de9e41b61b2d890fd4be408068da75cbeb05709, cut by tests/real/fetch.sh
+Excerpt of CHANGELOG.md from vuejs/core at 4d464dc86a2861b6bc2aff36c3a5850ccb2d3f7c, cut by tests/real/fetch.sh
+
+## [3.5.47](https://github.com/vuejs/core/compare/v3.5.46...v3.5.47) (2026-12-03)
+
+### Bug Fixes
+
+- …
+
+### Performance Improvements
+
+- …
 
 ## [3.5.46](https://github.com/vuejs/core/compare/v3.5.45...v3.5.46) (2026-11-20)
 

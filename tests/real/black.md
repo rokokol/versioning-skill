@@ -1,4 +1,4 @@
-Excerpt of CHANGES.md from psf/black at 573c81eb4628d376165c6c4f6e2893801c150d0f, cut by tests/real/fetch.sh
+Excerpt of CHANGES.md from psf/black at 1ffeb279aa37a737e8dd976e1b7f9b09f144821c, cut by tests/real/fetch.sh
 
 # Change Log
 
@@ -10,13 +10,7 @@ Excerpt of CHANGES.md from psf/black at 573c81eb4628d376165c6c4f6e2893801c150d0f
 
 - …
 
-- …
-
 ### Stable style
-
-- …
-
-- …
 
 - …
 
@@ -32,8 +26,6 @@ Excerpt of CHANGES.md from psf/black at 573c81eb4628d376165c6c4f6e2893801c150d0f
 
 - …
 
-- …
-
 ### Packaging
 
 - …
@@ -42,17 +34,11 @@ Excerpt of CHANGES.md from psf/black at 573c81eb4628d376165c6c4f6e2893801c150d0f
 
 - …
 
-- …
-
 ### Performance
 
 - …
 
-- …
-
 ### Output
-
-- …
 
 - …
 
@@ -68,11 +54,71 @@ Excerpt of CHANGES.md from psf/black at 573c81eb4628d376165c6c4f6e2893801c150d0f
 
 - …
 
-- …
-
 ### Documentation
 
 - …
+
+## Version 26.12.0
+
+### Highlights
+
+#### Please test the `--preview` style!
+
+- …
+
+- …
+
+- …
+
+- …
+
+#### Other highlights
+
+- …
+
+### Stable style
+
+- …
+
+### Preview style
+
+#### New preview styles
+
+- …
+
+#### Updates to preview styles
+
+- …
+
+#### Updates to unstable styles (`string_processing`)
+
+- …
+
+### Configuration
+
+- …
+
+### Parser
+
+- …
+
+### Performance
+
+- …
+
+### Output
+
+- …
+
+### _Blackd_
+
+- …
+
+### Integrations
+
+- …
+
+### Documentation
 
 - …
 
@@ -551,52 +597,6 @@ Excerpt of CHANGES.md from psf/black at 573c81eb4628d376165c6c4f6e2893801c150d0f
 ### Highlights
 
 - …
-
-- …
-
-- …
-
-### Stable style
-
-- …
-
-- …
-
-### Preview style
-
-- …
-
-### Configuration
-
-- …
-
-### Integrations
-
-- …
-
-## Version 23.12.1
-
-### Packaging
-
-- …
-
-## Version 23.12.0
-
-### Highlights
-
-- …
-
-- …
-
-### Stable style
-
-- …
-
-### Preview style
-
-- …
-
-### Configuration
 
 - …
 

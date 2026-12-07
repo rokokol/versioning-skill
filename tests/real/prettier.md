@@ -1,4 +1,30 @@
-Excerpt of CHANGELOG.md from prettier/prettier at deda65fd47c285b974e2a4397f26a33cfc1746b8, cut by tests/real/fetch.sh
+Excerpt of CHANGELOG.md from prettier/prettier at 8a71c996df67a1d16d0471c5c0c94f70fb55fdc6, cut by tests/real/fetch.sh
+
+# 3.10.2
+
+- …
+
+#### JavaScript: Fix missing semicolon after `prettier-ignore`d class property ([#20557](https://github.com/prettier/prettier/pull/20557) by [@kovsu](https://github.com/kovsu))
+
+- …
+```jsx
+- …
+```
+
+#### Miscellaneous: Do not infer `.eslintrc` as YAML ([#20596](https://github.com/prettier/prettier/pull/20596) by [@aloneangel45](https://github.com/aloneangel45))
+
+```console
+- …
+# Prettier 3.10
+- …
+```
+
+#### Flow: Support definite assignment assertions in Flow ([#20657](https://github.com/prettier/prettier/pull/20657) by [@noschiff](https://github.com/noschiff))
+
+- …
+```flow
+- …
+```
 
 # 3.10.1
 
@@ -574,29 +600,3 @@ Excerpt of CHANGELOG.md from prettier/prettier at deda65fd47c285b974e2a4397f26a3
 - …
 
 # 3.3.3
-
-- …
-
-#### Add parentheses for nullish coalescing in ternary ([#16391](https://github.com/prettier/prettier/pull/16391) by [@cdignam-segment](https://github.com/cdignam-segment))
-
-- …
-
-- …
-```js
-- …
-```
-
-#### Add parentheses for decorator expressions ([#16458](https://github.com/prettier/prettier/pull/16458) by [@y-schneider](https://github.com/y-schneider))
-
-- …
-
-- …
-```ts
-- …
-```
-
-#### Support `@let` declaration syntax ([#16474](https://github.com/prettier/prettier/pull/16474) by [@sosukesuzuki](https://github.com/sosukesuzuki))
-
-- …
-
-- …

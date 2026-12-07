@@ -1,8 +1,18 @@
-Excerpt of CHANGELOG.md from googleapis/release-please at 05c6a4f71022304d4edad24ea90c1c16324503d5, cut by tests/real/fetch.sh
+Excerpt of CHANGELOG.md from googleapis/release-please at 2768360c56c9ed25f74e0d25f6953f607043f5f9, cut by tests/real/fetch.sh
 
 # Changelog
 
 - …
+
+- …
+
+## [17.12.0](https://github.com/googleapis/release-please/compare/v17.11.2...v17.12.0) (2026-12-02)
+
+### Features
+
+- …
+
+### Bug Fixes
 
 - …
 
@@ -587,16 +597,6 @@ Excerpt of CHANGELOG.md from googleapis/release-please at 05c6a4f71022304d4edad2
 - …
 
 ## [15.1.1](https://github.com/googleapis/release-please/compare/v15.1.0...v15.1.1) (2023-01-06)
-
-### Bug Fixes
-
-- …
-
-## [15.1.0](https://github.com/googleapis/release-please/compare/v15.0.0...v15.1.0) (2023-01-05)
-
-### Features
-
-- …
 
 ### Bug Fixes
 

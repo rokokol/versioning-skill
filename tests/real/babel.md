@@ -1,4 +1,4 @@
-Excerpt of CHANGELOG.md from babel/babel at 73c4539f5e60c9ad117588ee1ad96e7cb85a5003, cut by tests/real/fetch.sh
+Excerpt of CHANGELOG.md from babel/babel at 58d7b5374031be98f8ad2a3a8ac10e9aaec1ec08, cut by tests/real/fetch.sh
 
 # Changelog
 
@@ -10,6 +10,22 @@ Excerpt of CHANGELOG.md from babel/babel at 73c4539f5e60c9ad117588ee1ad96e7cb85a
 
 - …
 
+- …
+## v8.1.5 (2026-12-02)
+
+#### :eyeglasses: Spec Compliance
+- …
+
+#### :bug: Bug Fix
+- …
+
+#### :memo: Documentation
+- …
+
+#### :house: Internal
+- …
+
+#### :running_woman: Performance
 - …
 ## v8.1.4 (2026-11-27)
 

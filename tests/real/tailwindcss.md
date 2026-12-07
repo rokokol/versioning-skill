@@ -1,4 +1,4 @@
-Excerpt of CHANGELOG.md from tailwindlabs/tailwindcss at f95406ebb8d9c53d377e0ebb5467c318704c93cf, cut by tests/real/fetch.sh
+Excerpt of CHANGELOG.md from tailwindlabs/tailwindcss at c2bfe3538e4b69762358c48b502a5449cf016872, cut by tests/real/fetch.sh
 
 # Changelog
 
